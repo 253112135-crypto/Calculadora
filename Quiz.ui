@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>657</width>
+    <height>493</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Quiz Goku - Eddy</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color: rgb(15, 23, 42);</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="styleSheet">
+    <string notr="true">background-color: rgb(15, 23, 42);</string>
+   </property>
+   <widget class="QFrame" name="frameFondo">
+    <property name="geometry">
+     <rect>
+      <x>70</x>
+      <y>20</y>
+      <width>500</width>
+      <height>355</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: rgb(30, 41, 59);
+border: 2px solid rgb(255, 140, 0);
+border-radius: 16px;</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Raised</enum>
+    </property>
+   </widget>
+   <widget class="QLabel" name="tvTitulo">
+    <property name="geometry">
+     <rect>
+      <x>110</x>
+      <y>40</y>
+      <width>420</width>
+      <height>60</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Segoe UI</family>
+      <pointsize>18</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: rgb(255, 255, 255);
+background-color: transparent;
+border: none;</string>
+    </property>
+    <property name="text">
+     <string>pregunta</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+    <property name="wordWrap">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QFrame" name="lineGoku">
+    <property name="geometry">
+     <rect>
+      <x>280</x>
+      <y>115</y>
+      <width>80</width>
+      <height>3</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: rgb(255, 140, 0);
+border: none;</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::HLine</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Plain</enum>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="rdOpcionUno">
+    <property name="geometry">
+     <rect>
+      <x>170</x>
+      <y>140</y>
+      <width>300</width>
+      <height>36</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Segoe UI</family>
+      <pointsize>13</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: rgb(255, 255, 255);
+background-color: transparent;
+border: none;
+spacing: 12px;
+}
+QRadioButton::indicator {
+width: 18px;
+height: 18px;
+border-radius: 9px;
+border: 2px solid rgb(255, 140, 0);
+background-color: transparent;
+}
+QRadioButton::indicator:checked {
+background-color: rgb(255, 140, 0);
+}</string>
+    </property>
+    <property name="text">
+     <string>Respuesta 1</string>
+    </property>
+    <property name="checked">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="rdOpcionDos">
+    <property name="geometry">
+     <rect>
+      <x>170</x>
+      <y>185</y>
+      <width>300</width>
+      <height>36</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Segoe UI</family>
+      <pointsize>13</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: rgb(255, 255, 255);
+background-color: transparent;
+border: none;
+spacing: 12px;
+}
+QRadioButton::indicator {
+width: 18px;
+height: 18px;
+border-radius: 9px;
+border: 2px solid rgb(255, 140, 0);
+background-color: transparent;
+}
+QRadioButton::indicator:checked {
+background-color: rgb(255, 140, 0);
+}</string>
+    </property>
+    <property name="text">
+     <string>Respuesta 2</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="rdOpcionTres">
+    <property name="geometry">
+     <rect>
+      <x>170</x>
+      <y>230</y>
+      <width>300</width>
+      <height>36</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Segoe UI</family>
+      <pointsize>13</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: rgb(255, 255, 255);
+background-color: transparent;
+border: none;
+spacing: 12px;
+}
+QRadioButton::indicator {
+width: 18px;
+height: 18px;
+border-radius: 9px;
+border: 2px solid rgb(255, 140, 0);
+background-color: transparent;
+}
+QRadioButton::indicator:checked {
+background-color: rgb(255, 140, 0);
+}</string>
+    </property>
+    <property name="text">
+     <string>Respuesta 3</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btnAceptar">
+    <property name="geometry">
+     <rect>
+      <x>240</x>
+      <y>295</y>
+      <width>160</width>
+      <height>44</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Segoe UI</family>
+      <pointsize>12</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+background-color: rgb(255, 107, 0);
+color: rgb(255, 255, 255);
+border: none;
+border-radius: 10px;
+}
+QPushButton:hover {
+background-color: rgb(255, 140, 0);
+}</string>
+    </property>
+    <property name="text">
+     <string>Aceptar</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btnComenzar">
+    <property name="geometry">
+     <rect>
+      <x>240</x>
+      <y>295</y>
+      <width>160</width>
+      <height>44</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Segoe UI</family>
+      <pointsize>12</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+background-color: rgb(255, 107, 0);
+color: rgb(255, 255, 255);
+border: none;
+border-radius: 10px;
+}
+QPushButton:hover {
+background-color: rgb(255, 140, 0);
+}</string>
+    </property>
+    <property name="text">
+     <string>Comenzar</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btnReiniciar">
+    <property name="geometry">
+     <rect>
+      <x>240</x>
+      <y>390</y>
+      <width>160</width>
+      <height>44</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Segoe UI</family>
+      <pointsize>12</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+background-color: rgb(255, 107, 0);
+color: rgb(255, 255, 255);
+border: none;
+border-radius: 10px;
+}
+QPushButton:hover {
+background-color: rgb(255, 140, 0);
+}</string>
+    </property>
+    <property name="text">
+     <string>Volver a iniciar</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="imvLogo">
+    <property name="geometry">
+     <rect>
+      <x>220</x>
+      <y>125</y>
+      <width>200</width>
+      <height>160</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: transparent;
+border: none;</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="imvResultado">
+    <property name="geometry">
+     <rect>
+      <x>220</x>
+      <y>125</y>
+      <width>200</width>
+      <height>200</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: transparent;
+border: none;</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="tvResultado">
+    <property name="geometry">
+     <rect>
+      <x>110</x>
+      <y>335</y>
+      <width>420</width>
+      <height>30</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Segoe UI</family>
+      <pointsize>13</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: rgb(255, 255, 255);
+background-color: transparent;
+border: none;</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+    <property name="wordWrap">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>60</x>
+      <y>390</y>
+      <width>55</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>   </string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>657</width>
+     <height>26</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
